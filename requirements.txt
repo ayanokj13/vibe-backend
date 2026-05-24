@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+supabase
+python-dotenv
+groq
+pydantic
+requests
+websockets
+pillow
